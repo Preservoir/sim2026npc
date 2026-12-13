@@ -6,17 +6,28 @@ local function spawn_npc(itemstack, user, pointed_thing, npc_type)
     local pos = vector.new(pointed_thing.above.x, pointed_thing.above.y, pointed_thing.above.z)
     local name = sim2026npc.registry.random_name()
     local id = sim2026npc.registry.register(pos, name, npc_type)
+    
     local entity_name = (npc_type == "3d") and "sim2026npc:npc_3d" or "sim2026npc:npc_sprite"
-    local obj = core.add_entity(pos, entity_name, core.write_json({ id = id }))
-    if obj and npc_type == "sprite" then
+    
+    -- Спавним сущность БЕЗ staticdata
+    local obj = core.add_entity(pos, entity_name)
+    
+    if obj then
+        -- Ждем 1 тик, чтобы x_mob_core создал таблицу сущности, и присваиваем ID напрямую
         core.after(0, function()
             local lua_entity = obj:get_luaentity()
             if lua_entity then
-                sim2026npc.sprite.apply(lua_entity, "sim_guy1.png")
+                lua_entity.id = id 
+                if npc_type == "sprite" then
+                    sim2026npc.sprite.apply(lua_entity, "sim_guy1.png")
+                end
             end
         end)
     end
-    if not core.is_creative_enabled(user:get_player_name()) then itemstack:take_item() end
+    
+    if not core.is_creative_enabled(user:get_player_name()) then 
+        itemstack:take_item() 
+    end
     return itemstack
 end
 
@@ -54,6 +65,5 @@ core.register_tool("sim2026npc:sim_scepter", {
     inventory_image = "sim_scepter.png",
     wield_image = "sim_scepter.png",
     stack_max = 1,
-    -- ВАЖНО: on_use для правого клика убран. Меню открывается через
-    -- on_rightclick самой сущности (см. sim_core.lua).
+    -- Меню открывается через on_rightclick самой сущности в sim_core.lua
 })
