@@ -44,7 +44,7 @@ Name field is filled with random default. Edit to custom name.
 Skin is chosen from dropdown list. Remember to add 'npc_' to filename to distinguish NPC skins from other textures and write it to your '\mods\sim2026npc\textures' folder.    
 Schedule Job is chosen from dropdown list. In 20261220 version, we have only default actions available.    
 'Starts at' is the time to start job. Please input time in format "1" to "24" hours. Wrong formats will be autocorrected by engine. NPC will perform prescribed action forever until has a scheduled command to start new action.    
-x, y, z are game coordinates for the job. After you click 'Save changes', NPC starts walking to prescribed coordinates then starts prescribed job. Choose coordinates wisely!
+x, y, z are game coordinates for the job. After you click 'Save changes', NPC starts walking to prescribed coordinates then starts prescribed job. Choose coordinates wisely! If format is incorrect, engine will apply NPC's current position. Coordinate limit is +-29000, thus mod may not work properly on world edges.    
 NPCs have some pathfinding IQ but they don't understand doors and ladders, so far.    
 
 #### 3.3. Chat commands.
