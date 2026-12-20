@@ -14,7 +14,7 @@ Nextgen peaceful household NPCs based on X Mob Core
 
 ## 2. Disclaimers
 2.1. Release 20261220 comes with no guarantee of compatibility or stability. Tested only on PC / Windows / Luanti 5.18.1 portable / Minetest Game.  
-2.2. Dependence on X* mod family by SaKeL is very high. I have decided to rely upon his promising features, instead of generating own junk code.
+2.2. Dependence on X* mod family by SaKeL is very high. I have decided to rely upon his promising features, instead of generating own junk code.    
 2.3. Yes I'm vibecoder. Marked as 100% coded by AI. Actually <100% but without modern LLM this mod could never be released. Yet, please appreciate my contribution, too: learning Lua, learning Luanti modding, scanning >3000 mods, learning and using LLM, learning and using Git, learning and applying legal (licensing) realm. MANY hours of debugging. Writing this manual manually, all in all :)  
    
 ## 3. Detailed documentation
