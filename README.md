@@ -52,7 +52,7 @@ Type '/sim2026npc_despawnall' if you get tired of those NPCs.
 
 #### 3.4. Notable code modules.
 In \sim2026npc\src\sim_core.lua, play with some parameters in BASE_DEF section to tune the mod for your preferences. E.g. increase 'walk_speed' which is currently 2.0.    
-In \sim2026npc\src\sim_core.lua, edit interface view to your preferences.    
+In \sim2026npc\src\formspec.lua there is some visual space left for possible future updates.
 Other files say for themselves, hardcoded.    
 
 ## 4. ToDo roadmap
