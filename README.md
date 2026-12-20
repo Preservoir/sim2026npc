@@ -62,8 +62,8 @@ Other files say for themselves, hardcoded.
 4.1.3. My NPCs are more of decoration: they do not actually "starve", they do not actually "work". I feel satisfied with that.  
 4.1.4. I don't plan any crafting recipes. In solo, use Creative mode. If you are a server admin, use shop prices from zero to high, you know what to do.  
 #### 4.2. Maybe's
-4.2.1. Pathfinding. I'd appreciate better NPC's AI (using doors, ladders, 3D thinking) if it wasn't a complicated challenge above my own IQ.
+4.2.1. Pathfinding. I'd appreciate better NPC's AI (using doors, ladders, 3D thinking) if it wasn't a complicated challenge above my own IQ.    
 4.2.2. More jobs / animations. I'm not an artist even more so 3D modeler. If you wish to help, please deliver .glb or .png models and we shall extend mod with them.  
-4.2.3. Dialogues? I feel the mod already full of code and burdened interface. More important, I have little ideas how dialogue system should look like.
+4.2.3. Dialogues? I feel the mod already full of code and burdened interface. More important, I have little ideas how dialogue system should look like.    
 4.2.4. Currently all NPC spawn is manual. If you really really want your CPU burned with horde of these guys, let's discuss a random spawn mechanics.  
-4.2.5. You still can fork this mod to any direction, as long as you are able to do it and follow Luanti ideology. 
+4.2.5. You still can fork this mod to any direction, as long as you are able to do it and follow Luanti ideology.
