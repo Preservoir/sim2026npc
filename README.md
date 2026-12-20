@@ -2,7 +2,7 @@
 Nextgen peaceful household NPCs based on X Mob Core
 
 ## 1. Quick impatient start.
-1.1. Install X Mob Core https://content.luanti.org/packages/SaKeL/x_mob_core/.  
+1.1. Install X Mob Core https://content.luanti.org/packages/SaKeL/x_mob_core/ and X Player API https://content.luanti.org/packages/SaKeL/x_player_api/
 1.2. Install this mod.
 1.3. Activate mods in main game menu for one world.  
 1.4. Run world in Creative mode.  
