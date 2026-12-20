@@ -2,12 +2,12 @@
 Nextgen peaceful household NPCs based on X Mob Core
 
 ## 1. Quick impatient start.
-1.1. Install X Mob Core https://content.luanti.org/packages/SaKeL/x_mob_core/ and X Player API https://content.luanti.org/packages/SaKeL/x_player_api/
-1.2. Install this mod.
+1.1. Install X Mob Core https://content.luanti.org/packages/SaKeL/x_mob_core/ and X Player API https://content.luanti.org/packages/SaKeL/x_player_api/    
+1.2. Install this mod.    
 1.3. Activate mods in main game menu for one world.  
 1.4. Run world in Creative mode.  
 1.5. Make sure you have privs. Type in game chat: /grantme all  
-1.6. Take "sim_egg_3d" and "scepter" from recipe list. Optionally "sim_egg_sprite".
+1.6. Take "sim_egg_3d" and "scepter" from recipe list. Optionally "sim_egg_sprite".    
 1.7. Egg -> right-click on anything.  
 1.8. Scepter -> right-click on NPC.  
 1.9. Have fun.  
