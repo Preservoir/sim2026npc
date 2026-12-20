@@ -1,6 +1,7 @@
-# sim2026npc
+# Sim 2026 NPC
 Nextgen peaceful household NPCs based on X Mob Core.    
-'Readme' valid for initial release "20261220".
+'Readme' valid for initial release "20261220".    
+Technical name: sim2026npc.    
 
 ## 1. Quick impatient start.
 1.1. Install X Mob Core https://content.luanti.org/packages/SaKeL/x_mob_core/    
