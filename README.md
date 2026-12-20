@@ -38,7 +38,7 @@ Scepter works only with sim2026npc entities and will not recognize NPCs from oth
 Left-click Egg on NPC to despawn. Be careful with your deeply tuned ones: despawn is total deletion of entity. Don't wear Egg in hand if not necessary.
 
 #### 3.2. Formspec control panel
-Header is NPC technical ID.
+Header is NPC technical ID.    
 Changes will not be applied unless you push 'Save changes' button!    
 Name field is filled with random default. Edit to custom name.    
 Skin is chosen from dropdown list. Remember to add 'npc_' to filename to distinguish NPC skins from other textures and write it to your '\mods\sim2026npc\textures' folder.    
