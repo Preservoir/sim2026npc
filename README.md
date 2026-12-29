@@ -84,5 +84,5 @@ Other files say for themselves, hardcoded.
 5.1. Details in LICENSE.txt.    
 5.2. sim2026npc mod code: MIT.    
 5.3. Third-party media: npc_character.png by Jordach (CC BY-SA 3.0) from Minetest Game, mod player_api. Included unmodified; renamed from character.png.    
-5.4. Third-party media: textures/npc_x_player_armor_character.png by SaKeL (CC BY 4.0) from mod x_player_armor. Included unmodified; renamed from x_player_armor_character.png.    
+5.4. Third-party media: npc_x_player_armor_character.png by SaKeL (CC BY 4.0) from mod x_player_armor. Included unmodified; renamed from x_player_armor_character.png.    
 5.5. Preservoir's textures: MIT.    
