@@ -1,21 +1,71 @@
+sim2026npc — licenses
+===========================
+-------------------------------------------------------------------------------
+1. Code
+-------------------------------------------------------------------------------
+Code of "Sim 2026 NPC" mod was created by Preservoir and is licensed
+under the MIT License (full text below).
+
+-------------------------------------------------------------------------------
+2. Third-party media
+-------------------------------------------------------------------------------
+
+textures/npc_character.png
+    Jordach (CC BY-SA 3.0)
+    License: https://creativecommons.org/licenses/by-sa/3.0/
+    Source: Minetest Game, mod player_api (character.png)
+    https://github.com/luanti-org/minetest_game
+    Included unmodified; renamed from character.png.
+
+textures/npc_x_player_armor_character.png
+    SaKeL (CC BY 4.0)
+    License: https://creativecommons.org/licenses/by/4.0/
+    Source: mod x_player_armor (x_player_armor_character.png)
+    https://github.com/sakel-hub/x_player_armor
+    Included unmodified; renamed from x_player_armor_character.png.
+
+-------------------------------------------------------------------------------
+2. Own media
+-------------------------------------------------------------------------------
+
+The following textures were created by Preservoir and are licensed
+under the MIT License (full text below):
+
+
+    textures/sim_egg_3d.png
+    textures/sim_egg_sprite.png
+    textures/sim_scepter.png
+    textures/npc_preservoir.png
+    textures/flat_1nator128.png
+    textures/flat_clown128.png
+    textures/flat_farmer128.png
+    textures/flat_miner128.png
+    textures/flat_snowman128.png
+    textures/flat_teacher128.png
+
+
+-------------------------------------------------------------------------------
 MIT License
+-------------------------------------------------------------------------------
 
-Copyright (c) 2026 Sergey Pe
+Copyright (c) 2026 Preservoir
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+The above copyright notice and this permission notice shall be
+included in all copies or substantial portions of the Software.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS
+BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
