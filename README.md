@@ -35,26 +35,26 @@ With very simple tools, you can now perform domestic life, shop keeping, factory
 * Items 'sim_egg_3d' and 'sim_egg_sprite' added in game. Textures 'sim_egg_3d.png' and 'sim_egg_sprite' initially AI generated, resized, recolored by myself.    
 * Item 'scepter' added in game. Texture 'sim_scepter.png' painted by myself.  
 * Obtain items into player's inventory: Creative mode only.    
-With Egg in hand, right-click on any node to spawn an NPC.    
-'sim_egg_3d' spawns 3D NPC using SaKeL's "X Player" model. Fully operable.    
-'sim_egg_sprite" spawns sprite NPC made of single flat texture. That's ugly-coded proof of concept, more like a billboard. No limits set for texture: use it for fun or forget.    
-Add your NPC 3D-textures to \sim2026npc\textures\ and rename with mask 'npc_*.png' to make texture visible to this mod.    
-Right-click Scepter on any node except NPC - calls chunk borders visualization. Just for convenience.    
-Right-click Scepter on NPC - calls formspec to control NPC.    
-Scepter works only with sim2026npc entities and will not recognize NPCs from other mods.    
-NPCs have aggression set to zero; no collision with objects (walk through other mobs and Players); immortal.    
-Left-click Egg on NPC to despawn. Be careful with your deeply tuned pets: despawn is total deletion of entity. Don't wear Egg in hand if not necessary.
+* With Egg in hand, right-click on any node to spawn an NPC.    
+* 'sim_egg_3d' spawns 3D NPC using SaKeL's "X Player" model. Fully operable.    
+* 'sim_egg_sprite" spawns sprite NPC made of single flat texture. That's ugly-coded proof of concept, more like a billboard. No limits set for texture: use it for fun or forget.    
+* Add your NPC 3D-textures to \sim2026npc\textures\ and rename with mask 'npc_*.png' to make texture visible to this mod.    
+* Right-click Scepter on any node except NPC - calls chunk borders visualization. Just for convenience.    
+* Right-click Scepter on NPC - calls formspec to control NPC.    
+* Scepter works only with sim2026npc entities and will not recognize NPCs from other mods.    
+* NPCs have aggression set to zero; no collision with objects (walk through other mobs and Players); immortal.    
+* Left-click Egg on NPC to despawn. Be careful with your deeply tuned pets: despawn is total deletion of entity. Don't wear Egg in hand if not necessary.
 
 #### 3.2. Formspec control panel
-Header is NPC technical ID.    
-Changes will not be applied unless you push 'Save changes' button!    
-Name field is filled with random default. Edit to custom name.    
-3D skin is chosen from dropdown list. Remember to add 'npc_*.png' mask at filename beginning to distinguish NPC skins from other textures, and write it to your '\mods\sim2026npc\textures\' folder.    
-Optionally adjust model size to depict children or giants. Size is only visual. Physical model remains at 1.0. In-game range is set to 0.5...3.0. Range can be extended in formspec.lua code at your risk.
-Schedule Job is chosen from dropdown list. In 20261231 version, we have only default actions available: Idle, Walk, Sprint, Mine, Sit, Lay.    
-'Starts at' is the time to start job. Please input time in format "0" to "23" hours. Wrong formats will be autocorrected by engine. NPC will perform prescribed action forever until having a scheduled command to start new action.    
-x, y, z are game coordinates for the job. After you click 'Save changes', NPC starts walking to prescribed coordinates then starts prescribed job. Choose coordinates wisely! If format is incorrect, engine will apply NPC's current position. Coordinate range is +-29000, thus mod may not work properly on world edges.    
-NPCs have a crumb of pathfinding IQ, but they don't understand doors and ladders yet.    
+* Header is NPC technical ID.    
+* Changes will not be applied unless you push 'Save changes' button!    
+* Name field is filled with random default. Edit to custom name.    
+* 3D skin is chosen from dropdown list. Remember to add 'npc_*.png' mask at filename beginning to distinguish NPC skins from other textures, and write it to your '\mods\sim2026npc\textures\' folder.    
+* Optionally adjust model size to depict children or giants. Size is only visual. Physical model remains at 1.0. In-game range is set to 0.5...3.0. Range can be extended in formspec.lua code at your risk.
+* Schedule Job is chosen from dropdown list. In 20261231 version, we have only default actions available: Idle, Walk, Sprint, Mine, Sit, Lay.    
+* 'Starts at' is the time to start job. Please input time in format "0" to "23" hours. Wrong formats will be autocorrected by engine. NPC will perform prescribed action forever until having a scheduled command to start new action.    
+* x, y, z are game coordinates for the job. After you click 'Save changes', NPC starts walking to prescribed coordinates then starts prescribed job. Choose coordinates wisely! If format is incorrect, engine will apply NPC's current position. Coordinate range is +-29000, thus mod may not work properly on world edges.    
+* NPCs have a crumb of pathfinding IQ, but they don't understand doors and ladders yet.    
 
 #### 3.3. Administrating.
 Anyone holding the Scepter can edit any NPC regardless of distance or ownership. This is indifferent for single-player and trusted-server use. For multi-user servers with untrusted players, treat the Scepter as an admin-only item, granting it to responsible players only.    
