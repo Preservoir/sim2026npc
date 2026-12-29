@@ -16,7 +16,7 @@ Technical name: sim2026npc.
 1.10. Have fun.  
 
 ## 2. Disclaimers
-2.1. Release 20261220 comes with no guarantee of compatibility or stability or security. Tested only on PC / Windows / Luanti 5.18.1 portable / Minetest Game.  
+2.1. Release 20261231 comes with no guarantee of compatibility or stability or security. Tested only on PC / Windows / Luanti 5.18.1 portable / Minetest Game.  
 2.2. Luacheck passed.    
 2.3. Elementary security check passed: https://rubenwardy.com/minetest_modding_book/en/quality/security.html    
 2.4. Dependence on 'X...' mod family by SaKeL is very high. I have decided to rely upon his promising features, instead of generating own junk code.    
@@ -32,9 +32,9 @@ Main idea is to simulate peaceful householding, family and social life in Luanti
 With very simple tools, you can now perform domestic life, shop keeping, factory & farm fuss, HoReCa clintele and much more.
 
 #### 3.1. Items, models, textures
-Items 'sim_egg_3d' and 'sim_egg_sprite' added in game. Textures 'sim_egg_3d.png' and 'sim_egg_sprite' initially AI generated, resized, recolored by myself.    
-Item 'scepter' added in game. Texture 'sim_scepter.png' painted by myself.  
-Obtain items into player's inventory: Creative mode only.    
+* Items 'sim_egg_3d' and 'sim_egg_sprite' added in game. Textures 'sim_egg_3d.png' and 'sim_egg_sprite' initially AI generated, resized, recolored by myself.    
+* Item 'scepter' added in game. Texture 'sim_scepter.png' painted by myself.  
+* Obtain items into player's inventory: Creative mode only.    
 With Egg in hand, right-click on any node to spawn an NPC.    
 'sim_egg_3d' spawns 3D NPC using SaKeL's "X Player" model. Fully operable.    
 'sim_egg_sprite" spawns sprite NPC made of single flat texture. That's ugly-coded proof of concept, more like a billboard. No limits set for texture: use it for fun or forget.    
@@ -42,7 +42,7 @@ Add your NPC 3D-textures to \sim2026npc\textures\ and rename with mask 'npc_*.pn
 Right-click Scepter on any node except NPC - calls chunk borders visualization. Just for convenience.    
 Right-click Scepter on NPC - calls formspec to control NPC.    
 Scepter works only with sim2026npc entities and will not recognize NPCs from other mods.    
-NPCs have aggression set to zero; no collision with objects (walk through other mobs and Players); immortal.
+NPCs have aggression set to zero; no collision with objects (walk through other mobs and Players); immortal.    
 Left-click Egg on NPC to despawn. Be careful with your deeply tuned pets: despawn is total deletion of entity. Don't wear Egg in hand if not necessary.
 
 #### 3.2. Formspec control panel
